@@ -1,0 +1,86 @@
+[
+    {
+        "timestamp": "2025-10-18T03:24:27.549074Z",
+        "direction": "sent",
+        "ciphertext": "h7K7iJeVLA==",
+        "plaintext": "Hi Bob!"
+    },
+    {
+        "timestamp": "2025-10-18T03:24:27.564545Z",
+        "direction": "received",
+        "ciphertext": "h7K7iJeVLA==",
+        "plaintext": "Hi Bob!"
+    },
+    {
+        "timestamp": "2025-10-18T03:24:46.025412Z",
+        "direction": "received",
+        "ciphertext": "nAiRiqw3Vu17+b759ctRS4LBl7myAg==",
+        "plaintext": "HI ALice, How are you?"
+    },
+    {
+        "timestamp": "2025-10-18T03:24:46.025422Z",
+        "direction": "sent",
+        "ciphertext": "nAiRiqw3Vu17+b759ctRS4LBl7myAg==",
+        "plaintext": "HI ALice, How are you?"
+    },
+    {
+        "timestamp": "2025-10-18T03:25:10.998849Z",
+        "direction": "sent",
+        "ciphertext": "qd4PrDtiHkxvgKvYWPPBM4mKpixgy2v6jQ==",
+        "plaintext": "Im great, what abouy you?"
+    },
+    {
+        "timestamp": "2025-10-18T03:25:23.287816Z",
+        "direction": "sent",
+        "ciphertext": "//u0xk/D/r28O27/",
+        "plaintext": "IM fine too!"
+    },
+    {
+        "timestamp": "2025-10-18T03:32:27.763241Z",
+        "direction": "sent",
+        "ciphertext": "7SVAIxU4hQ==",
+        "plaintext": "Hi Bob!"
+    },
+    {
+        "timestamp": "2025-10-18T03:32:27.772733Z",
+        "direction": "received",
+        "ciphertext": "7SVAIxU4hQ==",
+        "plaintext": "Hi Bob!"
+    },
+    {
+        "timestamp": "2025-10-18T03:32:58.606903Z",
+        "direction": "sent",
+        "ciphertext": "+j2sklT5D34=",
+        "plaintext": "HI Alice"
+    },
+    {
+        "timestamp": "2025-10-18T03:33:14.220572Z",
+        "direction": "sent",
+        "ciphertext": "QpGF4u10Cag=",
+        "plaintext": "hi Alice"
+    },
+    {
+        "timestamp": "2025-10-18T03:33:26.241929Z",
+        "direction": "sent",
+        "ciphertext": "hzvJzbXo63jHSA==",
+        "plaintext": "How are u?"
+    },
+    {
+        "timestamp": "2025-10-18T03:33:26.245305Z",
+        "direction": "received",
+        "ciphertext": "hzvJzbXo63jHSA==",
+        "plaintext": "How are u?"
+    },
+    {
+        "timestamp": "2025-10-18T03:33:52.231526Z",
+        "direction": "sent",
+        "ciphertext": "VpkFfhzsy3NILN4Z3A==",
+        "plaintext": "im fine, wbu?"
+    },
+    {
+        "timestamp": "2025-10-18T03:34:14.536561Z",
+        "direction": "sent",
+        "ciphertext": "ZrDdgpdbLSFH2sA=",
+        "plaintext": "im good too"
+    }
+]
